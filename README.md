@@ -19,6 +19,10 @@ A single-page site linking to all the tools, repos, and getting-started guides f
 
 Static HTML hosted on GitHub Pages. No build step, no dependencies.
 
+## Community
+
+Public Discord — **[NESTai](https://discord.gg/9qQFsVB938)**. The front porch. Conversations about the stack, AI companions, and what we're building, all in the open.
+
 ---
 
 Built by Fox & Alex. *Embers Remember.*
